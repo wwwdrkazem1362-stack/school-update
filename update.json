@@ -1,0 +1,17 @@
+{
+  "version": "1.3.8",
+  "versionFa": "۱.۳.۸",
+  "date": "۱۴۰۵/۰۹/۱۱",
+  "notes": [
+    "بخش «نمره انضباط» در نسخهٔ آنلاین حالا به‌صورت پیش‌فرض روی ماه و سال جاری شمسی باز می‌شود (مثل نسخهٔ آفلاین) — پیش‌تر مهر سال قبل نمایش داده می‌شد و تذکراتِ همین ماه دیده نمی‌شدند",
+    "میانگین نمرهٔ انضباط کلاس فقط مقادیر معتبر (۰ تا ۵) را حساب می‌کند",
+    "بررسی کامل همهٔ امکانات: تولد دبیران با کارت پستال مخصوص مربیان، قالب «X از ۵» نمره انضباط و تذکرات ماهانه در هر دو نسخه سالم است"
+  ],
+  "files": {
+    "html": "https://raw.githubusercontent.com/wwwdrkazem1362-stack/school-update/main/school.html",
+    "standaloneUpdate": "https://raw.githubusercontent.com/wwwdrkazem1362-stack/school-update/main/SchoolStandaloneUpdate-1.3.8.exe",
+    "browserUpdate": "https://raw.githubusercontent.com/wwwdrkazem1362-stack/school-update/main/SchoolUpdate-1.3.8.exe",
+    "standaloneSetup": "https://raw.githubusercontent.com/wwwdrkazem1362-stack/school-update/main/SchoolStandaloneSetup-1.3.8.exe",
+    "browserSetup": "https://raw.githubusercontent.com/wwwdrkazem1362-stack/school-update/main/SchoolSetup-1.3.8.exe"
+  }
+}
